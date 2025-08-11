@@ -1,0 +1,32 @@
+.stack {
+    margin-top: 20px;
+}
+
+.stack h3{
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.stack ul {
+    list-style: none;
+
+    display: flex;
+    gap: 10px;
+}
+
+.stack ul li {
+    border: 1px salid black;
+    border-radius: 3px;
+    padding: 7px 20px;
+    margin-top: 10px;
+}
+
+.html {
+    background-color: orange;
+    color:aqua;
+    font-weight: 600;
+
+}
+.css {
+    background-color: blue;
+}
